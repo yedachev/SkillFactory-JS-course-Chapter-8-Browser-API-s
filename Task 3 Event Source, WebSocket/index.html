@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задание 3. Чат на WebSocket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">Чат</div>
+    <div class="chat-window" id="chatWindow"></div>
+    <div class="input-row">
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="Введите сообщение..."
+        autocomplete="off"
+      />
+      <button class="btn btn--send" id="sendBtn">Отправить</button>
+      <button class="btn btn--geo" id="geoBtn">Геолокация</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
