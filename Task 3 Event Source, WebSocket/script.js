@@ -3,7 +3,8 @@ const messageInput = document.getElementById('messageInput');
 const sendBtn = document.getElementById('sendBtn');
 const geoBtn = document.getElementById('geoBtn');
 
-const ws = new WebSocket('wss://echo-ws-service.herokuapp.com');
+// const ws = new WebSocket('wss://echo-ws-service.herokuapp.com');
+const ws = new WebSocket('wss://echo.websocket.org/');
 
 let lastSentType = 'text';
 
